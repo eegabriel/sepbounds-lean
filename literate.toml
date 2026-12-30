@@ -1,0 +1,148 @@
+exclude = ["SeparableBounds.Smoke"]
+landing_page = "SeparableBounds.Guide"
+docstrings_as_text = true
+hide_commands = ["import", "open", "set_option", "namespace", "end"]
+extra_css = ["web/site.css"]
+order = [
+  "SeparableBounds.Setting2.ResponseTypes", "SeparableBounds.Setting2.Separable",
+  "SeparableBounds.Setting2.Population", "SeparableBounds.Setting2.Witness",
+  "SeparableBounds.Setting2.Gabriel", "SeparableBounds.Setting2.Transport",
+  "SeparableBounds.Setting2.Theorem3", "SeparableBounds.Setting2.PathEffects",
+  "SeparableBounds.Setting2.PathEffects.ThroughL", "SeparableBounds.Setting2.PathEffects.ThroughM",
+  "SeparableBounds.Setting2.PathEffects.ThroughBoth", "SeparableBounds.Setting2.Sep2KNeeded",
+  "SeparableBounds.Setting2.Frechet", "SeparableBounds.Setting2.Result3Sharpness",
+  "SeparableBounds.Setting2.Indirect", "SeparableBounds.Setting2.Identification",
+]
+
+[metadata]
+title = "Natural and separable effects: Lean proofs"
+description = "Machine-checked proofs of sharp bounds on natural and separable direct and indirect effects with binary mediators."
+
+[order_children]
+SeparableBounds = [
+  "SeparableBounds.Guide", "SeparableBounds.Scope",
+  "SeparableBounds.ResponseTypes", "SeparableBounds.Programs",
+  "SeparableBounds.CrossWorld", "SeparableBounds.Theorem1",
+  "SeparableBounds.Randomization", "SeparableBounds.Result2",
+  "SeparableBounds.Theorem2", "SeparableBounds.Result1",
+  "SeparableBounds.Indirect", "SeparableBounds.Identification",
+  "SeparableBounds.Example", "SeparableBounds.Setting2",
+  "SeparableBounds.Relations", "SeparableBounds.Basic",
+  "SeparableBounds.Transportation", "SeparableBounds.Witness",
+  "SeparableBounds.Coupling", "SeparableBounds.Hall", "SeparableBounds.Independence",
+  "SeparableBounds.Bridge",
+]
+
+[modules."SeparableBounds.Guide"]
+title = "Reading guide"
+
+[modules."SeparableBounds.Scope"]
+title = "Scope"
+
+[modules."SeparableBounds.ResponseTypes"]
+title = "Response types and estimands"
+
+[modules."SeparableBounds.Programs"]
+title = "The linear programs"
+
+[modules."SeparableBounds.CrossWorld"]
+title = "Cross-world probability"
+
+[modules."SeparableBounds.Theorem1"]
+title = "Theorem 1"
+
+[modules."SeparableBounds.Randomization"]
+title = "Theorem 1: weaker randomization"
+
+[modules."SeparableBounds.Result2"]
+title = "Result 2"
+
+[modules."SeparableBounds.Theorem2"]
+title = "Theorem 2"
+
+[modules."SeparableBounds.Result1"]
+title = "Result 1"
+
+[modules."SeparableBounds.Indirect"]
+title = "Indirect effects"
+
+[modules."SeparableBounds.Identification"]
+title = "Identification"
+
+[modules."SeparableBounds.Example"]
+title = "Worked example"
+
+[modules."SeparableBounds.Relations"]
+title = "Relations between the bounds"
+
+[modules."SeparableBounds.Basic"]
+title = "Tools: notation and mixtures"
+
+[modules."SeparableBounds.Transportation"]
+title = "Tools: a transportation plan"
+
+[modules."SeparableBounds.Witness"]
+title = "Tools: the attaining law, Setting I"
+
+[modules."SeparableBounds.Coupling"]
+title = "Tools: a coupling lemma"
+
+[modules."SeparableBounds.Independence"]
+title = "Tools: independent blocks"
+
+[modules."SeparableBounds.Bridge"]
+title = "Tools: matching printed bounds"
+
+[modules."SeparableBounds.Setting2.ResponseTypes"]
+title = "Response types and randomization"
+
+[modules."SeparableBounds.Setting2.Separable"]
+title = "Separable effects: the alignment"
+
+[modules."SeparableBounds.Setting2.Population"]
+title = "Theorem 4, validity"
+
+[modules."SeparableBounds.Setting2.Witness"]
+title = "Theorem 4, sharpness"
+
+[modules."SeparableBounds.Setting2.Gabriel"]
+title = "Printed bounds"
+
+[modules."SeparableBounds.Setting2.Sep2KNeeded"]
+title = "Theorem 4 needs the joint condition"
+
+[modules."SeparableBounds.Setting2.Frechet"]
+title = "Results 3 and 4"
+
+[modules."SeparableBounds.Setting2.Result3Sharpness"]
+title = "Result 3 is not sharp"
+
+[modules."SeparableBounds.Setting2.Indirect"]
+title = "Total and separable indirect effects"
+
+[modules."SeparableBounds.Setting2.Identification"]
+title = "Identification, Setting II"
+
+[modules."SeparableBounds.Setting2"]
+title = "Setting II: two mediators"
+
+[modules."SeparableBounds.Hall"]
+title = "Tools: Hall's theorem for real masses"
+
+[modules."SeparableBounds.Setting2.Transport"]
+title = "The transport problem"
+
+[modules."SeparableBounds.Setting2.Theorem3"]
+title = "Theorem 3 and Result 5"
+
+[modules."SeparableBounds.Setting2.PathEffects"]
+title = "Path-specific indirect effects"
+
+[modules."SeparableBounds.Setting2.PathEffects.ThroughL"]
+title = "Through L only"
+
+[modules."SeparableBounds.Setting2.PathEffects.ThroughM"]
+title = "Through M only"
+
+[modules."SeparableBounds.Setting2.PathEffects.ThroughBoth"]
+title = "Through both"

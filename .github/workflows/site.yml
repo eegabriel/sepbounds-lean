@@ -1,0 +1,51 @@
+name: Check proofs and publish site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      # Installs Lean, fetches the Mathlib cache, runs `lake build`.
+      - uses: leanprover/lean-action@v1
+        with:
+          build: true
+          test: false
+          use-mathlib-cache: true
+      - name: Axiom audit
+        run: lake env lean scripts/Audit.lean
+      - name: Build site
+        run: |
+          # Lake is a large process; this lets it start short-lived helpers on the runner.
+          sudo sysctl -w vm.overcommit_memory=1
+          python3 scripts/site.py "$(lake query :literateHtml)" _site
+          python3 scripts/check_links.py _site
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
