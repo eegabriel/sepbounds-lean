@@ -318,3 +318,7 @@ Pinned to Lean `v4.31.0` and the matching Mathlib release.
 Pushing to `main` runs `.github/workflows/site.yml`, which builds the library, runs
 the axiom audit, and publishes the website.  Before the first push, set *Settings →
 Pages → Source* to *GitHub Actions*.
+
+## License
+
+Released under the [Apache License 2.0](LICENSE).
